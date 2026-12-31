@@ -10,3 +10,4 @@ https://fly.io/blog/feed.xml Fly.io
 https://www.johndcook.com/blog/feed John Cook's Math
 https://courk.cc/feeds/all.atom.xml Courk tech
 https://sebastianraschka.com/rss_feed.xml Sebastian AI
+https://unsung.aresluna.org/feed.xml Craft Software
